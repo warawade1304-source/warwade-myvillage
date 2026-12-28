@@ -123,7 +123,7 @@ body{
 
 <body>
 
-<div class="top-header" style="display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap">📸 फोटो गॅलरी – ग्रामपंचायत वरवडे</div>
+<div class="top-header" style="display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap"><img src="images/logo.webp" alt="ग्रामपंचायत वरवडे" style="height:56px;max-width:130px;object-fit:contain">📸 फोटो गॅलरी – ग्रामपंचायत वरवडे</div>
 
 <!-- Menu -->
 <div class="menu">
@@ -160,6 +160,9 @@ function closePhoto(){
 }
 </script>
 
+<script src="custom-menu.js"></script>
+<style>.menu{gap:0!important}.menu a{padding:8px 8px!important;margin:0!important}</style>
+<style id="gp-nav">.menu{gap:6px!important;padding:6px!important}.menu a{border:1px solid currentColor!important;border-radius:8px!important;margin:0!important;padding:8px 12px!important}.menu a.gp-on{background:#FF6B00!important;color:#fff!important;border-color:#fff!important;font-weight:700!important}</style><script>(function(){function f(u){return u.pathname.split("/").pop()||"index.html"}function m(){document.querySelectorAll(".menu a").forEach(function(a){a.classList.toggle("gp-on",f(a)===f(location)&&a.search===location.search)})}m();addEventListener("load",function(){m();setTimeout(m,800)})})();</script>
 </body>
 </html>
 
